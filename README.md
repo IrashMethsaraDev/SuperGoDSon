@@ -6,5 +6,5 @@ I study computer science and build for the web. I like making things people can 
 
 ## Featured projects
 
-- **[Python Learning Hub](https://github.com/SuperGoDSon/Python-Learning-Hub):** A browser-based Python playground with a first lesson, coding challenges, and a roadmap. [Try the first lesson](https://python.irashmethsara.me/?page=playground&lesson=first).
-- **[AURA](https://github.com/SuperGoDSon/aura-site-management-public):** A dashboard for checking site health and testing backup recovery. [Explore the public demo](https://irashmethsara.me/aura/), which uses sample data.
+- **[Python Learning Hub](https://github.com/IrashMethsaraDev/Python-Learning-Hub):** A browser-based Python playground with a first lesson, coding challenges, and a roadmap. [Try the first lesson](https://python.irashmethsara.me/?page=playground&lesson=first).
+- **[AURA](https://github.com/IrashMethsaraDev/aura-site-management-public):** A dashboard for checking site health and testing backup recovery. [Explore the public demo](https://irashmethsara.me/aura/), which uses sample data.
